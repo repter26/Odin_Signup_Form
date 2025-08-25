@@ -1,0 +1,133 @@
+body{
+     margin: 0;
+    padding: 0;
+    display: flex;
+    height: 100vh;   /* lock to viewport height */
+    overflow: hidden; /* prevent any horizontal scroll if rounding issues */
+}
+
+@font-face {
+    font-family: Odin;
+    src: url(./assets/Norse-Bold.otf);
+}
+
+.image-container {
+    height: 100vh;
+    width: 35vw;
+    position: relative;
+}
+
+.image-container > img  {
+    height: inherit;
+    width: inherit;
+}
+
+.title {
+    position: absolute;
+    top: 20vh;              
+    left: 0;
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: inherit;
+    height: 100px;
+    color: white; 
+    font-family: Odin, sans-serif;
+    background-color: rgb(0 0 0 / 50%);
+    font-size: 2.5rem;
+    gap: 10px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.title > img {
+    height: inherit;
+}
+
+.form-container{
+    height: 100vh;
+    width: 65vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: sans-serif;
+    background-color: rgb(50 50 50 / 5%);
+}
+
+.form-container > div {
+    margin: 40px;
+}
+h3 {
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+    width: 38rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    background-color:white;
+    width: inherit;
+    padding-left: 40px;
+    padding-bottom: 40px;
+    gap: 20px;
+    font-size: 0.6rem;
+    box-shadow: 2px 2px 0 0 rgb(100 100 100 / 30%);
+}
+  
+form > div {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+
+}
+
+label {
+    display: block;
+}
+
+input{
+    display: block;
+    border: #E5E7EB solid 1px;
+    border-radius: 4px;
+    height: 20px;
+    width: 150px;
+}
+
+input:focus {
+    border: lightseagreen solid 1px;
+    outline: none;  /* remove default black/blue outline */
+    box-shadow: 2px 2px 0 0 rgb(200 200 200 / 30%);
+}
+
+input:invalid {
+    border: red solid 1px;
+    
+}
+
+button {
+    width: 9rem;
+    height: 2rem;
+    border: none;
+    border-radius: 4px;
+    margin: 30px;
+    background-color: #596D48;
+    color: white;
+    box-shadow: 2px 2px 0 0 rgb(100 100 100 / 30%);
+}
+
+p {
+    font-weight: normal;
+    margin-left: 30px;
+}
+
+a {
+    color: #596D48;
+}
+
+
+
+
